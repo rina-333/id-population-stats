@@ -100,7 +100,7 @@ export default {
 ```bash
 # 1. Clone repository
 git clone <repository-url>
-cd intprop
+cd id-population-stats
 
 # 2. Install dependencies backend
 npm install
